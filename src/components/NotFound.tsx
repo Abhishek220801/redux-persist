@@ -1,5 +1,3 @@
-import React from 'react'
-
 const NotFound = () => {
   return (
     <div className='absolute h-screen top-[50%] left-[50%]'>
